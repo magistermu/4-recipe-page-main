@@ -95,7 +95,7 @@
     --fw-900: 900;
 
     --fs-body: 1rem;
-    --fs-heading: clamp(2rem, 1.912rem + 0.3756vw, 2.25rem);
+    --fs-heading: clamp(2rem, 1.8239rem + 0.7512vw, 2.5rem);
     --fs-subheading: 1.5rem;
     
     --primary100: hsl(0, 0%, 100%);
@@ -285,8 +285,8 @@ margin-block-start: var(--space, 1.5em);
 }
  /* Blocks ---------------------------- */
  .recipe-card {
-    margin-block: 6rem;
-    padding: 2rem;
+    margin-block: 5rem;
+    padding: 2.2rem;
     background-color: var(--primary100);
     border-radius: var(--br-large);
     & img {
